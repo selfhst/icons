@@ -36778,5 +36778,17 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-11-26 10:06:31+00:00"
+    },
+    {
+        "Name": "Bytesized Hosting",
+        "Reference": "bytesized-hosting",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-01 15:44:43+00:00"
     }
 ]
