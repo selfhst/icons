@@ -36802,5 +36802,17 @@
         "Category": "Other",
         "Tags": "",
         "CreatedAt": "2026-12-02 17:59:34+00:00"
+    },
+    {
+        "Name": "Auralyn",
+        "Reference": "auralyn",
+        "SVG": "No",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-02 21:18:22+00:00"
     }
 ]
