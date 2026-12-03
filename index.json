@@ -36912,6 +36912,18 @@
         "CreatedAt": "2026-12-03 10:42:21+00:00"
     },
     {
+        "Name": "League Voice Recorder Backend",
+        "Reference": "league-voice-recorder-backend",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-03 11:34:39+00:00"
+    },
+    {
         "Name": "Audicle",
         "Reference": "audicle",
         "SVG": "Yes",
