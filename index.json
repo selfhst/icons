@@ -36982,5 +36982,17 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-12-03 10:58:41+00:00"
+    },
+    {
+        "Name": "Atlas (Ourplace)",
+        "Reference": "atlas-ourplace",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-03 22:17:10+00:00"
     }
 ]
