@@ -28178,11 +28178,11 @@
     {
         "Name": "Dockhand",
         "Reference": "dockhand",
-        "SVG": "No",
+        "SVG": "Yes",
         "PNG": "Yes",
         "WebP": "Yes",
-        "Light": "No",
-        "Dark": "No",
+        "Light": "Yes",
+        "Dark": "Yes",
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-01-02 17:22:15+00:00"
@@ -36994,5 +36994,29 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-12-03 22:17:10+00:00"
+    },
+    {
+        "Name": "Headwind MDM",
+        "Reference": "headwind-mdm",
+        "SVG": "No",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-08 12:24:19+00:00"
+    },
+    {
+        "Name": "Farna Control",
+        "Reference": "farna-control",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "Artificial Intelligence",
+        "CreatedAt": "2026-12-08 19:36:51+00:00"
     }
 ]
