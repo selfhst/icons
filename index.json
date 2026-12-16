@@ -37474,5 +37474,113 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-12-15 17:46:33+00:00"
+    },
+    {
+        "Name": "NasDash",
+        "Reference": "nasdash",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 10:47:08+00:00"
+    },
+    {
+        "Name": "Tanium",
+        "Reference": "tanium",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 10:48:37+00:00"
+    },
+    {
+        "Name": "Tanium Atlas",
+        "Reference": "tanium-atlas",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 10:50:06+00:00"
+    },
+    {
+        "Name": "endoflife.date",
+        "Reference": "endoflife-date",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 10:51:23+00:00"
+    },
+    {
+        "Name": "Globus",
+        "Reference": "globus",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 10:54:32+00:00"
+    },
+    {
+        "Name": "KloudKIT Workspace",
+        "Reference": "kloudkit-workspace",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "KloudKIT",
+        "CreatedAt": "2026-12-16 10:56:41+00:00"
+    },
+    {
+        "Name": "KloudKIT TestShed",
+        "Reference": "kloudkit-testshed",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "KloudKIT",
+        "CreatedAt": "2026-12-16 10:58:43+00:00"
+    },
+    {
+        "Name": "KloudKIT Looking Glass",
+        "Reference": "kloudkit-looking-glass",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 11:00:18+00:00"
+    },
+    {
+        "Name": "KloudKIT Portico",
+        "Reference": "kloudkit-portico",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-16 11:01:49+00:00"
     }
 ]
