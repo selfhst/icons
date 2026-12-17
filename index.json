@@ -37726,5 +37726,17 @@
         "Category": "Other",
         "Tags": "",
         "CreatedAt": "2026-12-17 13:08:19+00:00"
+    },
+    {
+        "Name": "Passwork Bridge",
+        "Reference": "passwork-bridge",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-17 13:24:52+00:00"
     }
 ]
