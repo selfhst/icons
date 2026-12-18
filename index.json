@@ -37738,5 +37738,17 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-12-17 13:24:52+00:00"
+    },
+    {
+        "Name": "Dnsmasq",
+        "Reference": "dnsmasq",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "Self-Hosted",
+        "Tags": "",
+        "CreatedAt": "2026-12-18 11:23:09+00:00"
     }
 ]
