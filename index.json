@@ -37750,5 +37750,53 @@
         "Category": "Self-Hosted",
         "Tags": "",
         "CreatedAt": "2026-12-18 11:23:09+00:00"
+    },
+    {
+        "Name": "algosec",
+        "Reference": "algosec",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Self-Hosted",
+        "Tags": "Artificial Intelligence",
+        "CreatedAt": "2026-12-19 10:17:46+00:00"
+    },
+    {
+        "Name": "BlueCat Networks",
+        "Reference": "bluecat-networks",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-19 10:44:48+00:00"
+    },
+    {
+        "Name": "Cert Logik",
+        "Reference": "cert-logik",
+        "SVG": "No",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "Other",
+        "Tags": "",
+        "CreatedAt": "2026-12-19 10:46:34+00:00"
+    },
+    {
+        "Name": "nference",
+        "Reference": "nference",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "",
+        "Tags": "",
+        "CreatedAt": "2026-12-19 10:50:43+00:00"
     }
 ]
