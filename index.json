@@ -37834,5 +37834,29 @@
         "Category": "",
         "Tags": "Indexers",
         "CreatedAt": "2026-12-19 11:25:13+00:00"
+    },
+    {
+        "Name": "MyAnonamouse",
+        "Reference": "myanonamouse",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "",
+        "Tags": "Indexers",
+        "CreatedAt": "2026-12-20 10:46:30+00:00"
+    },
+    {
+        "Name": "PSArips",
+        "Reference": "psarips",
+        "SVG": "No",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Category": "",
+        "Tags": "Indexers",
+        "CreatedAt": "2026-12-20 10:50:17+00:00"
     }
 ]
