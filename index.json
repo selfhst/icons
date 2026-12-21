@@ -37858,5 +37858,17 @@
         "Category": "",
         "Tags": "Indexers",
         "CreatedAt": "2026-12-20 10:50:17+00:00"
+    },
+    {
+        "Name": "MeduzaVPN",
+        "Reference": "meduzavpn",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Category": "",
+        "Tags": "VPN",
+        "CreatedAt": "2026-12-21 22:18:53+00:00"
     }
 ]
