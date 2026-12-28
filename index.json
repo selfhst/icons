@@ -34912,5 +34912,16 @@
         "Dark": "Yes",
         "Tags": "Apple",
         "CreatedAt": "2026-12-27 12:16:45+00:00"
+    },
+    {
+        "Name": "zfs.rent",
+        "Reference": "zfs-rent",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-28 12:44:13+00:00"
     }
 ]
