@@ -34923,5 +34923,38 @@
         "Dark": "Yes",
         "Tags": "",
         "CreatedAt": "2026-12-28 12:44:13+00:00"
+    },
+    {
+        "Name": "NetMedic",
+        "Reference": "netmedic",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-28 21:42:12+00:00"
+    },
+    {
+        "Name": "PHP",
+        "Reference": "php",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-29 17:19:53+00:00"
+    },
+    {
+        "Name": "Heritage (Genealogy)",
+        "Reference": "heritage-genealogy",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-29 17:22:13+00:00"
     }
 ]
