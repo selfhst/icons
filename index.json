@@ -34956,5 +34956,16 @@
         "Dark": "Yes",
         "Tags": "",
         "CreatedAt": "2026-12-29 17:22:13+00:00"
+    },
+    {
+        "Name": "LazyBackup",
+        "Reference": "lazybackup",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-30 10:19:24+00:00"
     }
 ]
