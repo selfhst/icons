@@ -11541,7 +11541,7 @@
     {
         "Name": "Cleanuparr",
         "Reference": "cleanuparr",
-        "SVG": "No",
+        "SVG": "Yes",
         "PNG": "Yes",
         "WebP": "Yes",
         "Light": "No",
@@ -34967,5 +34967,93 @@
         "Dark": "Yes",
         "Tags": "",
         "CreatedAt": "2026-12-30 10:19:24+00:00"
+    },
+    {
+        "Name": "Calibre-Web Automated",
+        "Reference": "calibre-web-automated",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:30:41+00:00"
+    },
+    {
+        "Name": "Sonora",
+        "Reference": "sonora",
+        "SVG": "No",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "No",
+        "Dark": "No",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:32:10+00:00"
+    },
+    {
+        "Name": "DeckView",
+        "Reference": "deckview",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:35:40+00:00"
+    },
+    {
+        "Name": "CMDdy",
+        "Reference": "cmddy",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:38:12+00:00"
+    },
+    {
+        "Name": "CMDsmtp",
+        "Reference": "cmdsmtp",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:39:36+00:00"
+    },
+    {
+        "Name": "CMDvpn",
+        "Reference": "cmdvpn",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:41:01+00:00"
+    },
+    {
+        "Name": "Themis",
+        "Reference": "themis",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:46:32+00:00"
+    },
+    {
+        "Name": "Thoth Coding",
+        "Reference": "thoth-coding",
+        "SVG": "Yes",
+        "PNG": "Yes",
+        "WebP": "Yes",
+        "Light": "Yes",
+        "Dark": "Yes",
+        "Tags": "",
+        "CreatedAt": "2026-12-31 11:47:45+00:00"
     }
 ]
