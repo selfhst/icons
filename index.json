@@ -3910,8 +3910,8 @@
         "SVG": "Yes",
         "PNG": "Yes",
         "WebP": "Yes",
-        "Light": "No",
-        "Dark": "No",
+        "Light": "Yes",
+        "Dark": "Yes",
         "Tags": "Video Games",
         "CreatedAt": "2024-09-05 17:39:12+00:00"
     },
